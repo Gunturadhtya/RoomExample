@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.restapiexample"
+    namespace = "com.gntr.roomexample"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -16,7 +16,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.restapiexample"
+        applicationId = "com.gntr.roomexample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
